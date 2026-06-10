@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "FormFiller",
+  "version": "1.0.0",
+  "description": "Fill web forms with your saved info in one click. Data stays on your machine.",
+  "permissions": ["storage", "activeTab", "scripting", "contextMenus"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "FormFiller — fill this form"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "fill-form": {
+      "suggested_key": {
+        "default": "Alt+Shift+F"
+      },
+      "description": "Fill the current page's form with the active profile"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>FormFiller — Profiles</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <h1>FormFiller profiles</h1>
+  <p class="hint">
+    Everything is stored locally in your browser. Fill in only what you want auto-filled —
+    empty fields are ignored.
+  </p>
+
+  <div class="toolbar">
+    <select id="profileSelect"></select>
+    <button id="addProfile">+ New profile</button>
+    <button id="renameProfile">Rename</button>
+    <button id="deleteProfile" class="danger">Delete</button>
+  </div>
+
+  <table id="fieldsTable">
+    <thead>
+      <tr><th>Field</th><th>Value</th><th></th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <button id="addCustom">+ Add custom field</button>
+
+  <div class="savebar">
+    <button id="saveBtn" class="primary">Save</button>
+    <span id="saveNote"></span>
+  </div>
+
+  <script src="common.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
